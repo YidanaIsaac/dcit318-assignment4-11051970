@@ -1,0 +1,12 @@
+C:\Users\ASUS TUF GMAIMG\source\repos\MedicalAppointmentSystem\MedicalAppointmentSystem\obj\Debug\MedicalAppointmentSystem.csproj.AssemblyReference.cache
+C:\Users\ASUS TUF GMAIMG\source\repos\MedicalAppointmentSystem\MedicalAppointmentSystem\obj\Debug\MedicalAppointmentSystem.Properties.Resources.resources
+C:\Users\ASUS TUF GMAIMG\source\repos\MedicalAppointmentSystem\MedicalAppointmentSystem\obj\Debug\MedicalAppointmentSystem.csproj.GenerateResource.cache
+C:\Users\ASUS TUF GMAIMG\source\repos\MedicalAppointmentSystem\MedicalAppointmentSystem\obj\Debug\MedicalAppointmentSystem.csproj.CoreCompileInputs.cache
+C:\Users\ASUS TUF GMAIMG\source\repos\MedicalAppointmentSystem\MedicalAppointmentSystem\obj\Debug\MedicalAppointmentSystem.DoctorListForm.resources
+C:\Users\ASUS TUF GMAIMG\source\repos\MedicalAppointmentSystem\MedicalAppointmentSystem\obj\Debug\MedicalAppointmentSystem.MainForm.resources
+C:\Users\ASUS TUF GMAIMG\source\repos\MedicalAppointmentSystem\MedicalAppointmentSystem\bin\Debug\MedicalAppointmentSystem.exe.config
+C:\Users\ASUS TUF GMAIMG\source\repos\MedicalAppointmentSystem\MedicalAppointmentSystem\bin\Debug\MedicalAppointmentSystem.exe
+C:\Users\ASUS TUF GMAIMG\source\repos\MedicalAppointmentSystem\MedicalAppointmentSystem\bin\Debug\MedicalAppointmentSystem.pdb
+C:\Users\ASUS TUF GMAIMG\source\repos\MedicalAppointmentSystem\MedicalAppointmentSystem\obj\Debug\MedicalAppointmentSystem.exe
+C:\Users\ASUS TUF GMAIMG\source\repos\MedicalAppointmentSystem\MedicalAppointmentSystem\obj\Debug\MedicalAppointmentSystem.pdb
+C:\Users\ASUS TUF GMAIMG\source\repos\MedicalAppointmentSystem\MedicalAppointmentSystem\obj\Debug\MedicalAppointmentSystem.exe.config

@@ -1,0 +1,10 @@
+C:\Users\Administrator\source\repos\PharmacyInventorySystem\PharmacyInventorySystem\obj\Debug\PharmacyInventorySystem.csproj.AssemblyReference.cache
+C:\Users\Administrator\source\repos\PharmacyInventorySystem\PharmacyInventorySystem\obj\Debug\PharmacyInventorySystem.Properties.Resources.resources
+C:\Users\Administrator\source\repos\PharmacyInventorySystem\PharmacyInventorySystem\obj\Debug\PharmacyInventorySystem.csproj.GenerateResource.cache
+C:\Users\Administrator\source\repos\PharmacyInventorySystem\PharmacyInventorySystem\obj\Debug\PharmacyInventorySystem.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\source\repos\PharmacyInventorySystem\PharmacyInventorySystem\bin\Debug\PharmacyInventorySystem.exe.config
+C:\Users\Administrator\source\repos\PharmacyInventorySystem\PharmacyInventorySystem\bin\Debug\PharmacyInventorySystem.exe
+C:\Users\Administrator\source\repos\PharmacyInventorySystem\PharmacyInventorySystem\bin\Debug\PharmacyInventorySystem.pdb
+C:\Users\Administrator\source\repos\PharmacyInventorySystem\PharmacyInventorySystem\obj\Debug\PharmacyInventorySystem.exe
+C:\Users\Administrator\source\repos\PharmacyInventorySystem\PharmacyInventorySystem\obj\Debug\PharmacyInventorySystem.pdb
+C:\Users\Administrator\source\repos\PharmacyInventorySystem\PharmacyInventorySystem\obj\Debug\PharmacyInventorySystem.exe.config

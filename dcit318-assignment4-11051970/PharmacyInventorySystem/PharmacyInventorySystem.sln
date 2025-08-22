@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PharmacyInventorySystem", "PharmacyInventorySystem\PharmacyInventorySystem.csproj", "{BBC541CA-A3F8-4313-90E4-3F0FC743D805}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BBC541CA-A3F8-4313-90E4-3F0FC743D805}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BBC541CA-A3F8-4313-90E4-3F0FC743D805}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BBC541CA-A3F8-4313-90E4-3F0FC743D805}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BBC541CA-A3F8-4313-90E4-3F0FC743D805}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7F0CFE88-667A-4710-AEEF-5AC950079A56}
+	EndGlobalSection
+EndGlobal
